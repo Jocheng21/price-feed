@@ -1,10 +1,10 @@
 {
   "fx": {
-    "asOf": "2026-11-20",
+    "asOf": "2026-11-22",
     "source": "yfinance",
-    "usdsgd": 1.2916
+    "usdsgd": 1.29
   },
-  "generatedAt": "2026-11-21T03:23:34+00:00",
+  "generatedAt": "2026-11-22T02:33:19+00:00",
   "note": "Each price carries the trading date its source reported. Tickers under 'unavailable' had no dated quote this run \u2014 keep the previous value and mark it stale.",
   "prices": {
     "AAPL": {
@@ -43,12 +43,6 @@
       "price": 4.3,
       "source": "yfinance"
     },
-    "C6L": {
-      "asOf": "2026-11-20",
-      "currency": "SGD",
-      "price": 6.99,
-      "source": "yfinance"
-    },
     "D05": {
       "asOf": "2026-11-20",
       "currency": "SGD",
@@ -59,6 +53,12 @@
       "asOf": "2026-11-20",
       "currency": "USD",
       "price": 1.2117,
+      "source": "yfinance"
+    },
+    "G3B": {
+      "asOf": "2026-11-20",
+      "currency": "SGD",
+      "price": 5.148,
       "source": "yfinance"
     },
     "GOOG": {
@@ -111,6 +111,6 @@
     }
   },
   "unavailable": [
-    "G3B"
+    "C6L"
   ]
 }
