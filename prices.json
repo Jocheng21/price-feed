@@ -1,124 +1,124 @@
 {
   "fx": {
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16",
     "source": "yfinance",
-    "usdsgd": 1.3002
+    "usdsgd": 1.3029
   },
-  "generatedAt": "2026-12-15T16:10:56+00:00",
+  "generatedAt": "2026-12-16T09:56:25+00:00",
   "note": "Each price carries the trading date its source reported. Tickers under 'unavailable' had no dated quote this run \u2014 keep the previous value and mark it stale.",
   "prices": {
     "AAPL": {
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-14",
       "currency": "USD",
-      "price": 329.77,
+      "price": 332.67,
       "source": "yfinance"
     },
     "AMZN": {
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-14",
       "currency": "USD",
-      "price": 255.06,
+      "price": 253.28,
       "source": "yfinance"
     },
     "AWX": {
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-16",
       "currency": "SGD",
-      "price": 4.75,
+      "price": 4.77,
       "source": "yfinance"
     },
     "BABA": {
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-14",
       "currency": "USD",
-      "price": 84.11,
+      "price": 85.35,
       "source": "yfinance"
     },
     "BN4": {
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-16",
       "currency": "SGD",
-      "price": 8.45,
+      "price": 8.33,
       "source": "yfinance"
     },
     "BS6": {
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-16",
       "currency": "SGD",
-      "price": 4.41,
+      "price": 4.43,
       "source": "yfinance"
     },
     "C6L": {
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-16",
       "currency": "SGD",
-      "price": 6.97,
+      "price": 6.92,
       "source": "yfinance"
     },
     "D05": {
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-16",
       "currency": "SGD",
-      "price": 62.41,
+      "price": 60.8,
       "source": "yfinance"
     },
     "FULLERTON": {
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-15",
       "currency": "USD",
-      "price": 1.2149,
+      "price": 1.215,
       "source": "yfinance"
     },
     "G3B": {
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-16",
       "currency": "SGD",
-      "price": 5.01,
+      "price": 4.94,
       "source": "yfinance"
     },
     "GOOG": {
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-14",
       "currency": "USD",
-      "price": 262.65,
+      "price": 263.04,
       "source": "yfinance"
     },
     "LION": {
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-14",
       "currency": "SGD",
-      "price": 1.268,
+      "price": 1.2679,
       "source": "yfinance"
     },
     "LLY": {
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-14",
       "currency": "USD",
-      "price": 1351.8639,
+      "price": 1363.35,
       "source": "yfinance"
     },
     "NVDA": {
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-14",
       "currency": "USD",
-      "price": 121.97,
+      "price": 123.62,
       "source": "yfinance"
     },
     "O39": {
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-16",
       "currency": "SGD",
-      "price": 25.0,
+      "price": 24.75,
       "source": "yfinance"
     },
     "SGOL": {
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-14",
       "currency": "USD",
-      "price": 35.17,
+      "price": 34.83,
       "source": "yfinance"
     },
     "VOO": {
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-14",
       "currency": "USD",
-      "price": 639.825,
+      "price": 641.02,
       "source": "yfinance"
     },
     "VTI": {
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-14",
       "currency": "USD",
-      "price": 343.945,
+      "price": 344.55,
       "source": "yfinance"
     },
     "Z74": {
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-16",
       "currency": "SGD",
-      "price": 4.21,
+      "price": 4.24,
       "source": "yfinance"
     }
   },
