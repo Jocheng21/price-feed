@@ -1,10 +1,10 @@
 {
   "fx": {
-    "asOf": "2026-12-20",
+    "asOf": "2026-12-21",
     "source": "yfinance",
-    "usdsgd": 1.3024
+    "usdsgd": 1.3018
   },
-  "generatedAt": "2026-12-20T01:20:26+00:00",
+  "generatedAt": "2026-12-21T01:30:15+00:00",
   "note": "Each price carries the trading date its source reported. Tickers under 'unavailable' had no dated quote this run \u2014 keep the previous value and mark it stale.",
   "prices": {
     "AAPL": {
@@ -20,9 +20,9 @@
       "source": "yfinance"
     },
     "AWX": {
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-21",
       "currency": "SGD",
-      "price": 4.83,
+      "price": 4.88,
       "source": "yfinance"
     },
     "BABA": {
@@ -32,27 +32,27 @@
       "source": "yfinance"
     },
     "BN4": {
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-21",
       "currency": "SGD",
-      "price": 8.5,
+      "price": 8.59,
       "source": "yfinance"
     },
     "BS6": {
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-21",
       "currency": "SGD",
-      "price": 4.42,
+      "price": 4.44,
       "source": "yfinance"
     },
     "C6L": {
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-21",
       "currency": "SGD",
-      "price": 6.74,
+      "price": 6.78,
       "source": "yfinance"
     },
     "D05": {
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-21",
       "currency": "SGD",
-      "price": 59.3,
+      "price": 59.97,
       "source": "yfinance"
     },
     "FULLERTON": {
@@ -62,9 +62,9 @@
       "source": "yfinance"
     },
     "G3B": {
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-21",
       "currency": "SGD",
-      "price": 4.898,
+      "price": 4.908,
       "source": "yfinance"
     },
     "GOOG": {
@@ -92,9 +92,9 @@
       "source": "yfinance"
     },
     "O39": {
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-21",
       "currency": "SGD",
-      "price": 24.34,
+      "price": 24.48,
       "source": "yfinance"
     },
     "SGOL": {
@@ -116,9 +116,9 @@
       "source": "yfinance"
     },
     "Z74": {
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-21",
       "currency": "SGD",
-      "price": 4.2,
+      "price": 4.19,
       "source": "yfinance"
     }
   },
